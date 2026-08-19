@@ -1,1 +1,1 @@
-[扬帆云年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！](https://ct.affxc.com/yangfanyun/)
+[扬帆云年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！](https://clashdownload-github.affout.com/yangfanyun/)
