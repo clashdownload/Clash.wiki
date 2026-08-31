@@ -63,3 +63,5 @@ ClashX Meta 是一款基于开源项目 Mihomo（原 Clash Meta）内核开发�
 ## 参考资源
 
 - [ClashX Meta](https://clashxmeta.org/?utm_source=github&utm_medium=clashdownload_clash)
+
+*ClashX Meta 使用教程及官网下载*
