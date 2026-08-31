@@ -62,6 +62,6 @@ Clash for Windows（简称 CFW）是一款基于 Electron 框架开发的图形�
 
 ## 参考资源
 
-- [Clash for Windows](https://clashforwindows.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [Clash for Windows](https://clashforwindows.org/?utm_source=github&utm_medium=clashdownload)
 
 *Clash for Windows 使用教程及官网下载*
