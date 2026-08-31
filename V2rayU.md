@@ -62,6 +62,6 @@ V2rayU 是一款基于 Swift 语言开发的 macOS 图形化代理客户端。�
 
 ## 参考资源
 
-- [V2rayU](https://v2rayu.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [V2rayU](https://v2rayu.org/?utm_source=github&utm_medium=clashdownload)
 
 *V2rayU 使用教程及官网下载*
