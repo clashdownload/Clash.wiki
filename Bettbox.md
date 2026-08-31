@@ -62,6 +62,6 @@ Bettbox 是一款基于新一代高性能内核开发的网络通用代理客户
 
 ## 参考资源
 
-- [Bettbox](https://getbettbox.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [Bettbox](https://getbettbox.org/?utm_source=github&utm_medium=clashdownload)
 
 *Bettbox 使用教程及官网下载*
