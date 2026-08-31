@@ -62,6 +62,6 @@ Clash Mi 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源、全平�
 
 ## 参考资源
 
-- [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clashdownload)
 
 *Clash Mi 使用教程及官网下载*
