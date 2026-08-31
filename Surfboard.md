@@ -62,6 +62,6 @@ Surfboard 是一款在安卓平台上极具声望的高性能网络调试工具�
 
 ## 参考资源
 
-- [Surfboard](https://getsurfboard.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [Surfboard](https://getsurfboard.org/?utm_source=github&utm_medium=clashdownload)
 
 *Surfboard 使用教程及官网下载*
