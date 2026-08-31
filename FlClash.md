@@ -62,6 +62,6 @@ FlClash 是一款基于 Flutter 开发的开源、跨平台图形化代理客户
 
 ## 参考资源
 
-- [FlClash](https://getflclash.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [FlClash](https://getflclash.org/?utm_source=github&utm_medium=clashdownload)
 
 *FlClash 使用教程及官网下载*
