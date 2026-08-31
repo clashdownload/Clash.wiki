@@ -62,6 +62,6 @@ Clash Nyanpasu 是一款基于 Tauri 框架开发的开源图形化客户端，�
 
 ## 参考资源
 
-- [Clash Nyanpasu](https://clashnyanpasu.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [Clash Nyanpasu](https://clashnyanpasu.org/?utm_source=github&utm_medium=clashdownload)
 
 *Clash Nyanpasu 使用教程及官网下载*
