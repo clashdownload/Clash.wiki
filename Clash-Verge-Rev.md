@@ -63,3 +63,5 @@ Clash Verge Rev 是原 Clash Verge 项目的社区继任者。它是一款使用
 ## 参考资源
 
 - [Clash Verge Rev](https://clashvergerev.org/?utm_source=github&utm_medium=clashdownload_clash)
+
+*Clash Verge Rev 使用教程及官网下载*
