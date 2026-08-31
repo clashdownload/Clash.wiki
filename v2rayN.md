@@ -62,6 +62,6 @@ v2rayN 是一款基于 .NET 框架开发的开源 Windows 图形化客户端。�
 
 ## 参考资源
 
-- [v2rayN](https://v2rayn.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [v2rayN](https://v2rayn.org/?utm_source=github&utm_medium=clashdownload)
 
 *v2rayN 使用教程及官网下载*
