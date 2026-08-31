@@ -62,6 +62,6 @@ ClashX 是一款专为 macOS 开发的图形化代理软件，基于功能强大
 
 ## 参考资源
 
-- [ClashX](https://clashx.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [ClashX](https://clashx.org/?utm_source=github&utm_medium=clashdownload)
 
 *ClashX 使用教程及官网下载*
