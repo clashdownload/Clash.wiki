@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Clash官网导航 (2026年8月更新)</h1>
+  <h1>Clash官网导航</h1>
   <p>
     <b>Clash全平台代理客户端下载 | Windows / macOS / Android / iOS / Linux / OpenWRT</b>
   </p>
