@@ -63,3 +63,5 @@ Clash Verge 是一款基于 Tauri 框架开发的开源桌面客户端，支持 
 ## 参考资源
 
 - [Clash Verge](https://clashverge.org/?utm_source=github&utm_medium=clashdownload_clash)
+
+*Clash Verge 使用教程及官网下载*
