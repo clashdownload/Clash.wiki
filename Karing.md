@@ -63,3 +63,5 @@ Karing 是一款基于 sing-box 内核开发的开源、全平台代理客户端
 ## 参考资源
 
 - [Karing](https://getkaring.org/?utm_source=github&utm_medium=clashdownload_clash)
+
+*Karing 使用教程及官网下载*
