@@ -62,6 +62,6 @@ Clash Meta for Android (CMFA) 是一款基于 Mihomo (原 Clash Meta) 内核开�
 
 ## 参考资源
 
-- [Clash Meta for Android](https://clashmetaforandroid.org/?utm_source=github&utm_medium=clashdownload_clash)
+- [Clash Meta for Android](https://clashmetaforandroid.org/?utm_source=github&utm_medium=clashdownload)
 
 *Clash Meta For Android 使用教程及官网下载*
