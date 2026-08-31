@@ -63,3 +63,5 @@ Sparkle是一款开箱即用的跨平台开源网络代理客户端。软件由�
 ## 参考资源
 
 - [Sparkle](https://getsparkle.org/?utm_source=github&utm_medium=clashdownload_clash)
+
+*Sparkle 使用教程及官网下载*
