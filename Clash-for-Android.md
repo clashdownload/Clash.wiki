@@ -63,3 +63,5 @@ Clash for Android (简称 CFA) 是一款基于 Clash 核心的安卓客户端，
 ## 参考资源
 
 - [Clash for Android](https://clashforandroid.org/?utm_source=github&utm_medium=clashdownload_clash)
+
+*Clash for Android 使用教程及官网下载*
