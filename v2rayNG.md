@@ -63,3 +63,5 @@ v2rayNG 是一款基于 Xray 核心的 Android 客户端。它以开源、纯净
 ## 参考资源
 
 - [v2rayNG](https://v2rayng.org.org/?utm_source=github&utm_medium=clashdownload_clash)
+
+*v2rayNG 使用教程及官网下载*
