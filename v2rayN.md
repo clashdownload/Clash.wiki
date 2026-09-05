@@ -6,6 +6,10 @@
 
 v2rayN 是一款基于 .NET 框架开发的开源 Windows 图形化客户端。作为 V2Ray/Xray/sing-box/Mihomo 核心最知名的图形界面之一，它以协议支持全、更新频率高以及完全免费开源的特性，成为了全球数百万 Windows 用户进行网络调试和跨境加速的首选。
 
+## 软件界面
+
+![v2rayN 主界面](https://github.com/user-attachments/assets/8b447497-0377-48c1-b2ed-1dac5aaefb87)
+
 ## 官网下载
 
 - [v2rayN GitHub 下载](https://github.com/2dust/v2rayN/releases)
