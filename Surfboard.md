@@ -6,6 +6,10 @@
 
 Surfboard 是一款在安卓平台上极具声望的高性能网络调试工具。由于其配置格式与知名 iOS 工具 Surge 高度兼容，因此常被用户亲切地称为 Surge for Android。它不仅提供了极具现代感的可视化界面，还拥有极低的任务调度延迟，是追求稳定与审美的安卓用户之首选。
 
+## 软件界面
+
+![Surfboard 主界面](https://github.com/user-attachments/assets/333b9769-e45b-4460-a6c2-90c151b6d986)
+
 ## 官网下载
 
 - [Surfboard GitHub 下载](https://github.com/getsurfboard/surfboard/releases)
