@@ -6,6 +6,10 @@
 
 v2rayNG 是一款基于 Xray 核心的 Android 客户端。它以开源、纯净、无广告及极高的协议兼容性，成为了安卓用户在进行网络调试和跨境加速时的装机必备。在 2026 年发布的 2.0.x 系列版本中，v2rayNG 引入了全新的 UI 交互与更强大的内核调度算法。
 
+## 软件界面
+
+![v2rayNG 主界面](https://github.com/user-attachments/assets/06f241d0-e223-4a92-b04d-4e9fc1ae28cd)
+
 ## 官网下载
 
 - [v2rayNG GitHub 下载](https://github.com/2dust/v2rayNG/releases)
