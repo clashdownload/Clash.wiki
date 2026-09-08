@@ -54,13 +54,13 @@ Clash Verge Rev 是原 Clash Verge 项目的社区继任者。它是一款使用
 
 点击界面左侧菜单订阅，在顶部输入框填入刚才复制的 URL 连接地址并点击导入即可，下载完成后点击对应的配置文件即可添加配置文件，如下图所示。
 
-![alt](url)
+![Clash Verge Rev 远程订阅地址](https://github.com/user-attachments/assets/ccce7a63-f9a5-4854-b0d9-50602db5f52c)
 
 #### 成功导入配置文件
 
 无论是远程配置文件方式导入节点还是本地配置文件方式导入节点，成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
 
-![alt](url)
+![Clash Verge Rev 成功导入配置文件](https://github.com/user-attachments/assets/c33d142b-2308-4f12-a7e5-4826170125b3)
 
 #### 选择代理节点
 
@@ -74,13 +74,13 @@ Clash Verge Rev 是原 Clash Verge 项目的社区继任者。它是一款使用
 
 然后在展开的节点组之中任意单击鼠标左键选择一个节点即可，如下图所示。
 
-![alt](url)
+![Clash Verge Rev 选择代理节点](https://github.com/user-attachments/assets/784e6f67-39aa-4724-8c16-d626194e751a)
 
 ### 启用代理
 
 启用系统代理，需要点击界面左侧菜单设置选项卡，找到系统代理并开启开关即可，开启状态下按钮状态为蓝色，如下图所示为开启状态。
 
-![alt](url)
+![Clash Verge Rev 启动代理](https://github.com/user-attachments/assets/e84c6b08-6594-448a-8902-9d35e37ae44f)
 
 ## 更多推荐
 
