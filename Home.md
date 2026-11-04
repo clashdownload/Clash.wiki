@@ -1,4 +1,4 @@
-# Clash 下载：先认系统，再认维护状态
+# Clash 下载怎么选：先认系统再认维护
 
 把本页当成官网式导航。停更的只留备份链；能点的名字都进本 Wiki 对应页。
 
@@ -27,11 +27,11 @@
 
 ## Linux
 
-与 Windows 类似，优先 [[Clash-Verge-Rev|Clash Verge Rev]] / [[FlClash|FlClash]]；命令行玩家另说，本 Wiki 以图形壳为主。
+与 Windows 类似，优先 [[Clash-Verge-Rev|Clash Verge Rev]] / [[FlClash|FlClash]]；命令行玩家另说，本 Wiki 以图形客户端为主。
 
 ## 为什么要先看维护状态
 
-停更壳不是「不能下载」，是「下载后你要自己承担协议和安全更新缺失」。导航把它们和现役分开，就是为了减少「装完不能用」的回环。
+停更客户端不是「不能下载」，是「下载后你要自己承担协议和安全更新缺失」。导航把它们和现役分开，就是为了减少「装完不能用」的回环。
 
 完整页列表：[[Bettbox|Bettbox]] · [[Clash-Meta-For-Android|Clash Meta for Android]] · [[Clash-Mi|Clash Mi]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Clash-Verge-Rev|Clash Verge Rev]] · [[Clash-Verge|Clash Verge]] · [[Clash-for-Android|Clash for Android]] · [[Clash-for-Windows|Clash for Windows]] · [[ClashX-Meta|ClashX Meta]] · [[ClashX|ClashX]] · [[FlClash|FlClash]] · [[Karing|Karing]] · [[Sparkle|Sparkle]] · [[Surfboard|Surfboard]] · [[V2rayU|V2rayU]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]]
 
